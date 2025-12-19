@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Confirmação de Cadastro</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilo-felinos.css" type="text/css">
+</head>
+<script src="estilo.js"></script>
+<body id="fundo">
+    <header>
+        <h1>Felidae - "Gatos" grandes</h1>
+        <nav>
+            <ul>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="index.html">Pagina Inicial</a></li>
+                <li><a href="panthera.html">Panthera</a></li>
+                <li><a href="outrosgatos.html">Outros gatinhos</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <section class="text-center mt-5 p-4">
+            <h2 class="mb-4">Eba! Seu cadastro foi realizado com Sucesso!!</h2>
+            
+            <p>Obrigado por se juntar à Felidae wiki, <strong>{{nome}}</strong>.</p>
+            <p>Enviamos um email de confirmação para: <strong>{{email}}</strong></p>
+            
+            <hr class="my-4">
+            
+            <h3>Curiosidade do Dia:</h3>
+            <p id="curiosidade-ajax" class="font-italic">carregando...</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Felinos Grandes</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="estilo.js"></script>
+</body>
+</html>
+
